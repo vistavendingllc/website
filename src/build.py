@@ -42,7 +42,7 @@ TEL = "+1" + _DIGITS
 TEL_SCHEMA = f"+1-{_DIGITS[:3]}-{_DIGITS[3:6]}-{_DIGITS[6:]}"
 EMAIL = e(BIZ["email"])
 ADDRESS_HTML = f'{e(BIZ["street"])}<br>{e(BIZ["city"])}, {e(BIZ["state"])} {e(BIZ["zip"])}'
-# Client's own wording (Kristin's email, 7 Dec 2026): About page, paragraph 1
+# Company description: About page paragraph 1, home intro, Google description
 TAGLINE = e(BIZ["company_description"])
 
 # Stock photos: free Pexels/Unsplash images. The build downloads each size it uses into
@@ -51,7 +51,7 @@ TAGLINE = e(BIZ["company_description"])
 _PX = "https://images.pexels.com/photos/{id}/pexels-photo-{id}.jpeg?auto=compress&cs=tinysrgb&w={w}"
 _UN = "https://images.unsplash.com/photo-{id}?w={w}&q=70&auto=format&fit=crop"
 PHOTOS = {
-    # No photos of people: Diego didn't want the same faces repeated across the site (8 Dec).
+    # No photos of people, so the same faces aren't repeated across the site.
     "lounge-cafe": ("un", "1606836576983-8b458e75221d"),
     "office-kitchen": ("un", "1755551631947-b6357779d627"),
     "cafeteria": ("un", "1761912915167-558fa68f16b7"), "kitchen-bright": ("un", "1656646424409-c924d122cc9f"),
