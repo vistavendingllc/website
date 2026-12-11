@@ -1,0 +1,937 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "vistavendingllc/website",
+    "branch": "main",
+    "commit_messages": {
+      "update": "Website edit: {{slug}} (from the dashboard)"
+    }
+  },
+  "site_url": "https://vistavendingllc.com",
+  "display_url": "https://vistavendingllc.com",
+  "logo_url": "/img/logo-header.png",
+  "media_folder": "site/img/uploads",
+  "public_folder": "/img/uploads",
+  "collections": [
+    {
+      "name": "general",
+      "label": "Business info",
+      "format": "json",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "business",
+          "label": "Phone, email, address & company description",
+          "file": "content/business.json",
+          "fields": [
+            {
+              "label": "Phone number",
+              "name": "phone",
+              "widget": "string",
+              "hint": "Shown in the top bar, footer and contact page. Calls go to this number."
+            },
+            {
+              "label": "Email address",
+              "name": "email",
+              "widget": "string",
+              "hint": "Shown on every page. Contact form messages are set up separately in Netlify."
+            },
+            {
+              "label": "Street address",
+              "name": "street",
+              "widget": "string"
+            },
+            {
+              "label": "City",
+              "name": "city",
+              "widget": "string"
+            },
+            {
+              "label": "State (2 letters)",
+              "name": "state",
+              "widget": "string"
+            },
+            {
+              "label": "ZIP code",
+              "name": "zip",
+              "widget": "string"
+            },
+            {
+              "label": "Top bar: left text",
+              "name": "top_bar_left",
+              "widget": "string",
+              "hint": "Small text at the very top of every page, e.g. the response time."
+            },
+            {
+              "label": "Top bar: right text",
+              "name": "top_bar_right",
+              "widget": "string"
+            },
+            {
+              "label": "Company description",
+              "name": "company_description",
+              "widget": "text",
+              "hint": "Shown under the main heading on the Home page and as the first paragraph on the About page. Google also uses it."
+            },
+            {
+              "label": "Service area line",
+              "name": "service_area",
+              "widget": "string",
+              "hint": "The blue strip above the footer on every page."
+            },
+            {
+              "label": "Footer text",
+              "name": "footer_text",
+              "widget": "text",
+              "hint": "Short line under the logo in the footer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pages",
+      "label": "Pages",
+      "format": "json",
+      "editor": {
+        "preview": false
+      },
+      "files": [
+        {
+          "name": "home",
+          "label": "Home page",
+          "file": "content/home.json",
+          "fields": [
+            {
+              "label": "Slideshow at the top",
+              "name": "slides",
+              "widget": "list",
+              "allow_add": false,
+              "min": 4,
+              "max": 4,
+              "hint": "Four slides, in order. The photos and where each button goes stay the same.",
+              "summary": "{{fields.title}}",
+              "fields": [
+                {
+                  "label": "Slide heading",
+                  "name": "title",
+                  "widget": "string"
+                },
+                {
+                  "label": "Slide text",
+                  "name": "text",
+                  "widget": "string"
+                },
+                {
+                  "label": "Button text",
+                  "name": "button",
+                  "widget": "string"
+                }
+              ]
+            },
+            {
+              "label": "Main heading",
+              "name": "intro_heading",
+              "widget": "string",
+              "hint": "The large heading under the slideshow. Important for Google."
+            },
+            {
+              "label": "\"One partner\" section: heading",
+              "name": "partner_heading",
+              "widget": "string"
+            },
+            {
+              "label": "\"One partner\" section: paragraph",
+              "name": "partner_text",
+              "widget": "text"
+            },
+            {
+              "label": "\"One partner\" section: checkmark list",
+              "name": "partner_checklist",
+              "widget": "list",
+              "min": 1,
+              "field": {
+                "label": "Item",
+                "name": "item",
+                "widget": "string"
+              }
+            },
+            {
+              "label": "\"Options\" section: heading",
+              "name": "options_heading",
+              "widget": "string"
+            },
+            {
+              "label": "\"Options\" section: paragraph",
+              "name": "options_text",
+              "widget": "text"
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "micro-markets",
+          "label": "Micro Markets page",
+          "file": "content/services/micro-markets.json",
+          "fields": [
+            {
+              "label": "Short description",
+              "name": "card_text",
+              "widget": "text",
+              "hint": "Shown on this service's card on the Home page and other service pages."
+            },
+            {
+              "label": "Main heading",
+              "name": "intro_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Main paragraph",
+              "name": "intro_text",
+              "widget": "text"
+            },
+            {
+              "label": "Checkmark list",
+              "name": "includes",
+              "widget": "list",
+              "min": 1,
+              "field": {
+                "label": "Item",
+                "name": "item",
+                "widget": "string"
+              },
+              "hint": "The two-column list of what's included."
+            },
+            {
+              "label": "Main button text",
+              "name": "button",
+              "widget": "string",
+              "hint": "The green button under the checkmark list. It goes to the Contact page."
+            },
+            {
+              "label": "Three highlight boxes",
+              "name": "features",
+              "widget": "list",
+              "allow_add": false,
+              "min": 3,
+              "max": 3,
+              "hint": "The three boxes with an icon, heading and short text.",
+              "summary": "{{fields.heading}}",
+              "fields": [
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Layers",
+                      "value": "layers"
+                    },
+                    {
+                      "label": "Clock",
+                      "value": "clock"
+                    },
+                    {
+                      "label": "Leaf (healthy)",
+                      "value": "leaf"
+                    },
+                    {
+                      "label": "Sliders (custom)",
+                      "value": "sliders"
+                    },
+                    {
+                      "label": "Wrench (service)",
+                      "value": "wrench"
+                    },
+                    {
+                      "label": "House",
+                      "value": "home"
+                    }
+                  ]
+                },
+                {
+                  "label": "Heading",
+                  "name": "heading",
+                  "widget": "string"
+                },
+                {
+                  "label": "Text",
+                  "name": "text",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Frequently asked questions",
+              "name": "faqs",
+              "widget": "list",
+              "min": 1,
+              "summary": "{{fields.question}}",
+              "hint": "Add, remove or reorder questions. Drag to reorder.",
+              "fields": [
+                {
+                  "label": "Question",
+                  "name": "question",
+                  "widget": "string"
+                },
+                {
+                  "label": "Answer",
+                  "name": "answer",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "vending",
+          "label": "Vending Machines page",
+          "file": "content/services/vending.json",
+          "fields": [
+            {
+              "label": "Short description",
+              "name": "card_text",
+              "widget": "text",
+              "hint": "Shown on this service's card on the Home page and other service pages."
+            },
+            {
+              "label": "Main heading",
+              "name": "intro_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Main paragraph",
+              "name": "intro_text",
+              "widget": "text"
+            },
+            {
+              "label": "Checkmark list",
+              "name": "includes",
+              "widget": "list",
+              "min": 1,
+              "field": {
+                "label": "Item",
+                "name": "item",
+                "widget": "string"
+              },
+              "hint": "The two-column list of what's included."
+            },
+            {
+              "label": "Main button text",
+              "name": "button",
+              "widget": "string",
+              "hint": "The green button under the checkmark list. It goes to the Contact page."
+            },
+            {
+              "label": "Three highlight boxes",
+              "name": "features",
+              "widget": "list",
+              "allow_add": false,
+              "min": 3,
+              "max": 3,
+              "hint": "The three boxes with an icon, heading and short text.",
+              "summary": "{{fields.heading}}",
+              "fields": [
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Layers",
+                      "value": "layers"
+                    },
+                    {
+                      "label": "Clock",
+                      "value": "clock"
+                    },
+                    {
+                      "label": "Leaf (healthy)",
+                      "value": "leaf"
+                    },
+                    {
+                      "label": "Sliders (custom)",
+                      "value": "sliders"
+                    },
+                    {
+                      "label": "Wrench (service)",
+                      "value": "wrench"
+                    },
+                    {
+                      "label": "House",
+                      "value": "home"
+                    }
+                  ]
+                },
+                {
+                  "label": "Heading",
+                  "name": "heading",
+                  "widget": "string"
+                },
+                {
+                  "label": "Text",
+                  "name": "text",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Frequently asked questions",
+              "name": "faqs",
+              "widget": "list",
+              "min": 1,
+              "summary": "{{fields.question}}",
+              "hint": "Add, remove or reorder questions. Drag to reorder.",
+              "fields": [
+                {
+                  "label": "Question",
+                  "name": "question",
+                  "widget": "string"
+                },
+                {
+                  "label": "Answer",
+                  "name": "answer",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "coffee",
+          "label": "Coffee Services page",
+          "file": "content/services/coffee.json",
+          "fields": [
+            {
+              "label": "Short description",
+              "name": "card_text",
+              "widget": "text",
+              "hint": "Shown on this service's card on the Home page and other service pages."
+            },
+            {
+              "label": "Main heading",
+              "name": "intro_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Main paragraph",
+              "name": "intro_text",
+              "widget": "text"
+            },
+            {
+              "label": "Checkmark list",
+              "name": "includes",
+              "widget": "list",
+              "min": 1,
+              "field": {
+                "label": "Item",
+                "name": "item",
+                "widget": "string"
+              },
+              "hint": "The two-column list of what's included."
+            },
+            {
+              "label": "Main button text",
+              "name": "button",
+              "widget": "string",
+              "hint": "The green button under the checkmark list. It goes to the Contact page."
+            },
+            {
+              "label": "Three highlight boxes",
+              "name": "features",
+              "widget": "list",
+              "allow_add": false,
+              "min": 3,
+              "max": 3,
+              "hint": "The three boxes with an icon, heading and short text.",
+              "summary": "{{fields.heading}}",
+              "fields": [
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Layers",
+                      "value": "layers"
+                    },
+                    {
+                      "label": "Clock",
+                      "value": "clock"
+                    },
+                    {
+                      "label": "Leaf (healthy)",
+                      "value": "leaf"
+                    },
+                    {
+                      "label": "Sliders (custom)",
+                      "value": "sliders"
+                    },
+                    {
+                      "label": "Wrench (service)",
+                      "value": "wrench"
+                    },
+                    {
+                      "label": "House",
+                      "value": "home"
+                    }
+                  ]
+                },
+                {
+                  "label": "Heading",
+                  "name": "heading",
+                  "widget": "string"
+                },
+                {
+                  "label": "Text",
+                  "name": "text",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Frequently asked questions",
+              "name": "faqs",
+              "widget": "list",
+              "min": 1,
+              "summary": "{{fields.question}}",
+              "hint": "Add, remove or reorder questions. Drag to reorder.",
+              "fields": [
+                {
+                  "label": "Question",
+                  "name": "question",
+                  "widget": "string"
+                },
+                {
+                  "label": "Answer",
+                  "name": "answer",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "water",
+          "label": "Water Solutions page",
+          "file": "content/services/water.json",
+          "fields": [
+            {
+              "label": "Short description",
+              "name": "card_text",
+              "widget": "text",
+              "hint": "Shown on this service's card on the Home page and other service pages."
+            },
+            {
+              "label": "Main heading",
+              "name": "intro_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Main paragraph",
+              "name": "intro_text",
+              "widget": "text"
+            },
+            {
+              "label": "Checkmark list",
+              "name": "includes",
+              "widget": "list",
+              "min": 1,
+              "field": {
+                "label": "Item",
+                "name": "item",
+                "widget": "string"
+              },
+              "hint": "The two-column list of what's included."
+            },
+            {
+              "label": "Main button text",
+              "name": "button",
+              "widget": "string",
+              "hint": "The green button under the checkmark list. It goes to the Contact page."
+            },
+            {
+              "label": "Three highlight boxes",
+              "name": "features",
+              "widget": "list",
+              "allow_add": false,
+              "min": 3,
+              "max": 3,
+              "hint": "The three boxes with an icon, heading and short text.",
+              "summary": "{{fields.heading}}",
+              "fields": [
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Layers",
+                      "value": "layers"
+                    },
+                    {
+                      "label": "Clock",
+                      "value": "clock"
+                    },
+                    {
+                      "label": "Leaf (healthy)",
+                      "value": "leaf"
+                    },
+                    {
+                      "label": "Sliders (custom)",
+                      "value": "sliders"
+                    },
+                    {
+                      "label": "Wrench (service)",
+                      "value": "wrench"
+                    },
+                    {
+                      "label": "House",
+                      "value": "home"
+                    }
+                  ]
+                },
+                {
+                  "label": "Heading",
+                  "name": "heading",
+                  "widget": "string"
+                },
+                {
+                  "label": "Text",
+                  "name": "text",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Frequently asked questions",
+              "name": "faqs",
+              "widget": "list",
+              "min": 1,
+              "summary": "{{fields.question}}",
+              "hint": "Add, remove or reorder questions. Drag to reorder.",
+              "fields": [
+                {
+                  "label": "Question",
+                  "name": "question",
+                  "widget": "string"
+                },
+                {
+                  "label": "Answer",
+                  "name": "answer",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "break-rooms",
+          "label": "Customized Break Rooms page",
+          "file": "content/services/break-rooms.json",
+          "fields": [
+            {
+              "label": "Short description",
+              "name": "card_text",
+              "widget": "text",
+              "hint": "Shown on this service's card on the Home page and other service pages."
+            },
+            {
+              "label": "Main heading",
+              "name": "intro_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Main paragraph",
+              "name": "intro_text",
+              "widget": "text"
+            },
+            {
+              "label": "Checkmark list",
+              "name": "includes",
+              "widget": "list",
+              "min": 1,
+              "field": {
+                "label": "Item",
+                "name": "item",
+                "widget": "string"
+              },
+              "hint": "The two-column list of what's included."
+            },
+            {
+              "label": "Main button text",
+              "name": "button",
+              "widget": "string",
+              "hint": "The green button under the checkmark list. It goes to the Contact page."
+            },
+            {
+              "label": "Three highlight boxes",
+              "name": "features",
+              "widget": "list",
+              "allow_add": false,
+              "min": 3,
+              "max": 3,
+              "hint": "The three boxes with an icon, heading and short text.",
+              "summary": "{{fields.heading}}",
+              "fields": [
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Layers",
+                      "value": "layers"
+                    },
+                    {
+                      "label": "Clock",
+                      "value": "clock"
+                    },
+                    {
+                      "label": "Leaf (healthy)",
+                      "value": "leaf"
+                    },
+                    {
+                      "label": "Sliders (custom)",
+                      "value": "sliders"
+                    },
+                    {
+                      "label": "Wrench (service)",
+                      "value": "wrench"
+                    },
+                    {
+                      "label": "House",
+                      "value": "home"
+                    }
+                  ]
+                },
+                {
+                  "label": "Heading",
+                  "name": "heading",
+                  "widget": "string"
+                },
+                {
+                  "label": "Text",
+                  "name": "text",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Frequently asked questions",
+              "name": "faqs",
+              "widget": "list",
+              "min": 1,
+              "summary": "{{fields.question}}",
+              "hint": "Add, remove or reorder questions. Drag to reorder.",
+              "fields": [
+                {
+                  "label": "Question",
+                  "name": "question",
+                  "widget": "string"
+                },
+                {
+                  "label": "Answer",
+                  "name": "answer",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "about",
+          "label": "About page",
+          "file": "content/about.json",
+          "fields": [
+            {
+              "label": "Heading",
+              "name": "heading",
+              "widget": "string"
+            },
+            {
+              "label": "Paragraphs",
+              "name": "paragraphs",
+              "widget": "list",
+              "min": 1,
+              "hint": "The first paragraph is the Company description from Business info. These follow it.",
+              "field": {
+                "label": "Paragraph",
+                "name": "paragraph",
+                "widget": "text"
+              }
+            },
+            {
+              "label": "Highlight section heading",
+              "name": "features_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Three highlight boxes",
+              "name": "features",
+              "widget": "list",
+              "allow_add": false,
+              "min": 3,
+              "max": 3,
+              "hint": "The three boxes with an icon, heading and short text.",
+              "summary": "{{fields.heading}}",
+              "fields": [
+                {
+                  "label": "Icon",
+                  "name": "icon",
+                  "widget": "select",
+                  "options": [
+                    {
+                      "label": "Layers",
+                      "value": "layers"
+                    },
+                    {
+                      "label": "Clock",
+                      "value": "clock"
+                    },
+                    {
+                      "label": "Leaf (healthy)",
+                      "value": "leaf"
+                    },
+                    {
+                      "label": "Sliders (custom)",
+                      "value": "sliders"
+                    },
+                    {
+                      "label": "Wrench (service)",
+                      "value": "wrench"
+                    },
+                    {
+                      "label": "House",
+                      "value": "home"
+                    }
+                  ]
+                },
+                {
+                  "label": "Heading",
+                  "name": "heading",
+                  "widget": "string"
+                },
+                {
+                  "label": "Text",
+                  "name": "text",
+                  "widget": "text"
+                }
+              ]
+            },
+            {
+              "label": "Bottom banner heading",
+              "name": "band_heading",
+              "widget": "string",
+              "hint": "The dark photo banner near the bottom of the page, above the phone number."
+            },
+            {
+              "label": "Bottom banner text",
+              "name": "band_text",
+              "widget": "text"
+            }
+          ]
+        },
+        {
+          "name": "contact",
+          "label": "Contact page",
+          "file": "content/contact.json",
+          "fields": [
+            {
+              "label": "Form heading",
+              "name": "form_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Text above the form",
+              "name": "form_intro",
+              "widget": "text"
+            },
+            {
+              "label": "Right side heading",
+              "name": "side_heading",
+              "widget": "string"
+            },
+            {
+              "label": "Right side text",
+              "name": "side_text",
+              "widget": "text"
+            },
+            {
+              "label": "Note under the address",
+              "name": "service_area_note",
+              "widget": "string"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "card_text": "A self-checkout convenience store right in your workplace.",
+  "intro_heading": "A convenience store inside your workplace",
+  "intro_text": "A micro market replaces the traditional bank of vending machines with open shelves, coolers and a self-checkout kiosk. Your team picks what they want, scans it and pays at the kiosk. We handle the stocking, the technology and the service.",
+  "button": "Plan Your Micro Market",
+  "includes": [
+    "Snacks & drinks",
+    "Fresh wraps & sandwiches",
+    "Healthy choices featured",
+    "Self-checkout kiosk",
+    "Items your team requests",
+    "Layout built for your space",
+    "Regular restocking",
+    "Product mix based on sales"
+  ],
+  "features": [
+    {
+      "icon": "layers",
+      "heading": "More Choice",
+      "text": "A much wider selection than a row of vending machines, with room for what your team asks for."
+    },
+    {
+      "icon": "clock",
+      "heading": "Open When You Are",
+      "text": "The market is there whenever your team is, including early starts and late shifts."
+    },
+    {
+      "icon": "leaf",
+      "heading": "Healthier Options",
+      "text": "Wraps, sandwiches, protein bars and organic fruit bars, easy to find on open shelves and coolers."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a micro market right for our location?",
+      "answer": "Micro markets tend to suit larger workplaces or locations with several shifts. Smaller teams may be a better fit for vending. We'll help you decide during your free consultation."
+    },
+    {
+      "question": "How much space do we need?",
+      "answer": "Less than you might think. Many markets fit in a corner of an existing break room, and we design the layout around your space."
+    },
+    {
+      "question": "What will our team be able to buy?",
+      "answer": "Snacks, drinks, fresh wraps and sandwiches, and healthier options like protein bars and organic fruit bars, plus specific items your team asks for. We adjust the mix based on what sells."
+    },
+    {
+      "question": "What does it cost our business?",
+      "answer": "Nothing for the equipment. We place the market at no cost to your business, and we handle the stocking and service."
+    }
+  ],
+  "band_heading": "Ready for a micro market at your workplace?",
+  "band_text": "Tell us about your location and we'll plan a market layout and product mix that fits your space, with a free, no-obligation quote."
+}

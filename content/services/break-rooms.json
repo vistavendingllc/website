@@ -1,0 +1,57 @@
+{
+  "card_text": "Break rooms designed around your space and preferences.",
+  "intro_heading": "Break rooms designed around your space and preferences",
+  "intro_text": "No two workplaces are the same. We look at your space, your headcount and what your team wants, then put together the right mix of micro market, vending, coffee and water service to make your break room work.",
+  "button": "Design Your Break Room",
+  "includes": [
+    "Space walk-through",
+    "Layout & equipment plan",
+    "Glass-front coolers & surrounds",
+    "Shelving units & kiosks",
+    "Vending & coffee machines",
+    "Water service",
+    "Product mix chosen with you",
+    "Ongoing service & updates"
+  ],
+  "features": [
+    {
+      "icon": "home",
+      "heading": "Walk-Through",
+      "text": "We visit your location, look at the space and learn about your team."
+    },
+    {
+      "icon": "sliders",
+      "heading": "Custom Plan",
+      "text": "We recommend the right equipment, layout and product mix for your needs."
+    },
+    {
+      "icon": "wrench",
+      "heading": "Install & Service",
+      "text": "We set everything up and keep it stocked, clean and running."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do we need a big room?",
+      "answer": "No. We design around the space you have, whether that's a small corner or a full break room."
+    },
+    {
+      "question": "Can you work with our existing setup?",
+      "answer": "Yes. We'll look at what you already have and recommend what to keep, add or change."
+    },
+    {
+      "question": "What do you supply?",
+      "answer": "Glass-front coolers and surrounds, shelving units, kiosks, and vending and coffee machines. We don't supply furniture."
+    },
+    {
+      "question": "Can our company pay for snacks and drinks for employees?",
+      "answer": "Yes. If your company would like to cover the cost, we can set up snacks and drinks that are free for your team."
+    },
+    {
+      "question": "How long does it take?",
+      "answer": "It depends on the setup. We'll give you a clear timeline after the walk-through."
+    }
+  ],
+  "band_heading": "Ready to upgrade your break room?",
+  "band_text": "Tell us about your space and we'll put together the right mix of micro market, vending, coffee and water service, with a free quote."
+}

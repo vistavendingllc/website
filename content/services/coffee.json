@@ -1,0 +1,47 @@
+{
+  "card_text": "Coffee vending machines, drip brewers and supplies, kept stocked for you.",
+  "intro_heading": "Office coffee your team will look forward to",
+  "intro_text": "Good coffee keeps people going. We set up the right equipment for your office, keep it stocked with the coffee and extras your team likes, and maintain it so it keeps working.",
+  "button": "Upgrade Your Coffee",
+  "includes": [
+    "Coffee vending machines & drip brewers",
+    "Coffee, tea & hot chocolate",
+    "Cups, lids & stirrers",
+    "Creamers & sweeteners",
+    "Equipment setup & upkeep",
+    "Scheduled restocking"
+  ],
+  "features": [
+    {
+      "icon": "sliders",
+      "heading": "Pick Your Brew",
+      "text": "From coffee vending machines to classic drip, we work with each company to find the right setup."
+    },
+    {
+      "icon": "layers",
+      "heading": "Never Run Out",
+      "text": "Coffee and supplies kept stocked on a schedule that fits your usage."
+    },
+    {
+      "icon": "wrench",
+      "heading": "Equipment Care",
+      "text": "We set up the equipment and help keep it clean and running."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What kind of coffee do you offer?",
+      "answer": "We tailor it to your team, from everyday favorites to the brands your team asks for, plus tea and hot chocolate."
+    },
+    {
+      "question": "Do we have to buy the equipment?",
+      "answer": "No. We place the equipment at no cost to your business and find the setup that fits your office."
+    },
+    {
+      "question": "Can coffee be combined with vending or a market?",
+      "answer": "Absolutely. Coffee pairs with any of our services, all handled by one partner."
+    }
+  ],
+  "band_heading": "Ready for better office coffee?",
+  "band_text": "Tell us about your office and we'll recommend the right coffee setup and supplies, with a free quote."
+}

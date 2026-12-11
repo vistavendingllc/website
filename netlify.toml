@@ -1,0 +1,4 @@
+# Netlify builds the site on every change: it runs the build script, then publishes the site folder.
+[build]
+  command = "python3 src/build.py"
+  publish = "site"

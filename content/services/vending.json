@@ -1,0 +1,51 @@
+{
+  "card_text": "Snack, drink and combo machines stocked with what your team buys.",
+  "intro_heading": "Vending machine service done right",
+  "intro_text": "Our vending machines are a great fit for offices, warehouses, shops and public spaces. We place modern, reliable machines, stock them with the products your team wants, and keep them running.",
+  "button": "Get a Machine Placed",
+  "includes": [
+    "Snack, drink & combo machines",
+    "Healthy & classic options",
+    "Product mix based on sales",
+    "Regular restocking",
+    "Items your team requests",
+    "Service response within 24 hours"
+  ],
+  "features": [
+    {
+      "icon": "sliders",
+      "heading": "Right-Sized",
+      "text": "We recommend the machines that fit your space and headcount."
+    },
+    {
+      "icon": "layers",
+      "heading": "Always Stocked",
+      "text": "Regular restocking based on what sells, so favorites don't run out."
+    },
+    {
+      "icon": "clock",
+      "heading": "24-Hour Service",
+      "text": "Machine acting up? Call or email us and we'll respond within 24 hours."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which locations is vending best for?",
+      "answer": "Vending works great for smaller teams, warehouses, shops, lobbies and anywhere a full micro market would be too much."
+    },
+    {
+      "question": "Can we request specific products?",
+      "answer": "Yes. We build the selection around your team, including healthier options like protein bars and organic fruit bars, and specific requests."
+    },
+    {
+      "question": "What happens if a machine has a problem?",
+      "answer": "Call or email us, and we'll respond within 24 hours."
+    },
+    {
+      "question": "Do we pay for the machines?",
+      "answer": "No. We place the machines at no cost to your business, and we stock and service them."
+    }
+  ],
+  "band_heading": "Ready for reliable vending at your location?",
+  "band_text": "Tell us about your space and your team, and we'll recommend the right machines and product mix, with a free quote."
+}

@@ -1,0 +1,47 @@
+{
+  "card_text": "Bottled water and filtered water coolers, delivered and maintained.",
+  "intro_heading": "Clean, great-tasting water for your team",
+  "intro_text": "Whether you want bottled water delivered, in large cooler jugs or cases, or a filtered water cooler for the break room, we'll set up a solution that fits your space and keep it running, alongside the rest of your refreshments.",
+  "button": "Set Up Water Service",
+  "includes": [
+    "Bottled water: cooler jugs & cases",
+    "Filtered water coolers",
+    "Scheduled deliveries",
+    "Set up for your space",
+    "Ongoing upkeep",
+    "Managed with your other services"
+  ],
+  "features": [
+    {
+      "icon": "leaf",
+      "heading": "Healthier Teams",
+      "text": "Easy access to clean water helps people stay hydrated at work."
+    },
+    {
+      "icon": "wrench",
+      "heading": "No Heavy Lifting",
+      "text": "We deliver and set up, so your team doesn't have to."
+    },
+    {
+      "icon": "layers",
+      "heading": "One Less Vendor",
+      "text": "Water comes from the same provider as your coffee and snacks."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you offer bottled water or filtered coolers?",
+      "answer": "Both. We deliver bottled water in large cooler jugs or cases, and we offer filtered water coolers. We'll recommend the right mix for your space and team size."
+    },
+    {
+      "question": "How often do you deliver?",
+      "answer": "We set a schedule that matches how much your team uses, and adjust it as needed."
+    },
+    {
+      "question": "Can water be added to our existing Vista service?",
+      "answer": "Yes. Water service pairs easily with micro markets, vending and coffee."
+    }
+  ],
+  "band_heading": "Ready to set up water service?",
+  "band_text": "Tell us about your location and we'll recommend bottled water, a filtered water cooler, or both, with a free quote."
+}
